@@ -1,0 +1,39 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "PGA.Web", "PGA.Web\PGA.Web.vbproj", "{A351C07A-0A3A-4EDE-9F02-BEB588C6FBD6}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "PGA.BL", "PGA.BL\PGA.BL.vbproj", "{C97161BE-7BCC-4FD7-9C58-58F5AB41604E}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "PGA.DAO", "PGA.DAO\PGA.DAO.vbproj", "{69D1C099-6BA0-4B60-8C67-9586D5CB1402}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "PGA.VO", "PGA.VO\PGA.VO.vbproj", "{3F3772B8-EF7A-45EF-BAC2-F5586D242FF4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A351C07A-0A3A-4EDE-9F02-BEB588C6FBD6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A351C07A-0A3A-4EDE-9F02-BEB588C6FBD6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A351C07A-0A3A-4EDE-9F02-BEB588C6FBD6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A351C07A-0A3A-4EDE-9F02-BEB588C6FBD6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C97161BE-7BCC-4FD7-9C58-58F5AB41604E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C97161BE-7BCC-4FD7-9C58-58F5AB41604E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C97161BE-7BCC-4FD7-9C58-58F5AB41604E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C97161BE-7BCC-4FD7-9C58-58F5AB41604E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{69D1C099-6BA0-4B60-8C67-9586D5CB1402}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{69D1C099-6BA0-4B60-8C67-9586D5CB1402}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{69D1C099-6BA0-4B60-8C67-9586D5CB1402}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{69D1C099-6BA0-4B60-8C67-9586D5CB1402}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F3772B8-EF7A-45EF-BAC2-F5586D242FF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F3772B8-EF7A-45EF-BAC2-F5586D242FF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F3772B8-EF7A-45EF-BAC2-F5586D242FF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F3772B8-EF7A-45EF-BAC2-F5586D242FF4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
